@@ -19,6 +19,7 @@ Projeto acadêmico de um sistema bancário simples em MySQL, com cadastro de cli
 | `tb_contas`         | Contas vinculadas a um cliente (número, agência e saldo)     |
 | `tb_movimentacoes`  | Depósitos, saques e PIX de cada conta                        |
 | `auditoria_contas`  | Registro automático de INSERT e UPDATE em `tb_contas`        |
+| `tb_transferencias `| Transferências e rastreio monetario                          |
 
 Relacionamentos:
 
