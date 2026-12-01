@@ -11,7 +11,7 @@ Projeto acadêmico de um sistema bancário simples em MySQL, com cadastro de cli
 └── README.md
 ```
 
-## 🗄️ Modelo de dados
+## Modelo de dados
 
 | Tabela              | Descrição                                                    |
 |---------------------|--------------------------------------------------------------|
@@ -26,7 +26,7 @@ Relacionamentos:
 - `tb_contas.id_cliente` → `tb_clientes.id`
 - `tb_movimentacoes.id_contas` → `tb_contas.id`
 
-## ⚙️ Recursos demonstrados
+## Recursos demonstrados
 
 - **Chaves primárias e estrangeiras** com `AUTO_INCREMENT`
 - **Consultas com `INNER JOIN`** (clientes + contas)
@@ -55,6 +55,6 @@ Pré-requisito: MySQL 8.0 ou superior (necessário para roles e funções JSON).
    SELECT * FROM itai.auditoria_contas;
    ```
 
-## Autores
+## Autor
 
 - Arthur Santos
