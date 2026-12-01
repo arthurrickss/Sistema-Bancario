@@ -2,7 +2,7 @@
 
 Projeto acadêmico de um sistema bancário simples em MySQL, com cadastro de clientes, contas, movimentações, controle de transações e auditoria via triggers.
 
-## 📂 Estrutura
+## Estrutura
 
 ```
 .
@@ -33,7 +33,7 @@ Relacionamentos:
 - **Triggers de auditoria** (`trg_contas_ai` e `trg_contas_au`) que gravam os dados antigos e novos em JSON, junto com o usuário da conexão e data/hora
 - **Controle de acesso** com usuários, role `r_dba` e `GRANT`
 
-## 🚀 Como executar
+## Como executar
 
 Pré-requisito: MySQL 8.0 ou superior (necessário para roles e funções JSON).
 
@@ -54,8 +54,6 @@ Pré-requisito: MySQL 8.0 ou superior (necessário para roles e funções JSON).
    SELECT * FROM itai.auditoria_contas;
    ```
 
-## 👥 Autores
+## Autores
 
-- Thiago Rodrigues
-- Robson Santana
 - Arthur Santos
